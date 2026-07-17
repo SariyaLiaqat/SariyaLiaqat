@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Sariya Liaqat</h1>
 
-<!--
-**SariyaLiaqat/SariyaLiaqat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Flutter Developer • Backend Learner • AI Enthusiast
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+Building beautiful mobile applications with Flutter while exploring Node.js, PostgreSQL, and AI technologies.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👩‍💻 About Me
+
+- 💙 Passionate about Flutter development
+- 🚀 Currently learning Backend Development (Node.js & PostgreSQL)
+- 🤖 Exploring AI and Large Language Models (LLMs)
+- 🌱 Always building projects to improve my skills
+- 🎯 Goal: Build products that solve real-world problems
