@@ -57,7 +57,7 @@ I enjoy transforming ideas into well-designed products while continuously improv
 <img src="https://skillicons.dev/icons?i=gmail" />
 </a>
 &nbsp;&nbsp;
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="www.linkedin.com/in/sariya-liaqat-266358407">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 &nbsp;&nbsp;
