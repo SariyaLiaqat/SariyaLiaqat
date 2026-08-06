@@ -63,22 +63,16 @@ Currently, I'm expanding my expertise in Artificial Intelligence, Large Language
 
 # 🌐 Connect With Me
 
+<h2 align="center">🌐 Connect With Me</h2>
+
 <p align="center">
-
-<a href="mailto:YOUR_EMAIL" target="_blank">
-<img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-
-&nbsp;&nbsp;
-
-<a href="https://www.linkedin.com/in/sariya-liaqat-266358407" target="_blank">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-&nbsp;&nbsp;
-
-<a href="https://github.com/SariyaLiaqat" target="_blank">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-
+  <a href="mailto:YOUR_EMAIL" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/sariya-liaqat-266358407" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/SariyaLiaqat" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
