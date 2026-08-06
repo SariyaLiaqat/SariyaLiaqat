@@ -1,67 +1,84 @@
 <h1 align="center">Hi 👋, I'm Sariya Liaqat</h1>
 
 <h3 align="center">
-Flutter Developer • Backend Developer
+Flutter Developer | Backend Developer | Building Scalable Mobile Applications
 </h3>
 
 <p align="center">
-Building scalable mobile applications with Flutter and modern backend solutions using Node.js and PostgreSQL.
-Currently exploring AI-powered applications and SaaS architecture.
+Building scalable mobile applications with Flutter and modern backend solutions using Node.js, Express.js, and PostgreSQL.
+Currently exploring AI-powered applications, SaaS architecture, and modern software engineering.
 </p>
 
 ---
 
-## 👋 About Me
+# 👋 About Me
 
-I am a Flutter developer with a passion for creating clean, performant, and user-focused mobile applications.
+I am a passionate Flutter Developer focused on building beautiful, scalable, and high-performance mobile applications.
 
-My interests extend beyond mobile development into backend engineering, where I work with Node.js, Express.js, and PostgreSQL to build scalable systems. I am also exploring Artificial Intelligence and Large Language Models to develop intelligent software solutions.
+Beyond Flutter, I enjoy backend development using Node.js, Express.js, and PostgreSQL to create reliable APIs and scalable systems.
 
-I enjoy transforming ideas into well-designed products while continuously improving my technical skills and understanding of modern software architecture.
-
----
-
-## 🎯 Current Focus
-
-- Building cross-platform applications with Flutter
-- Developing scalable backend systems using Node.js and PostgreSQL
-- Exploring AI and Large Language Model applications
-- Designing modern SaaS products and user experiences
-- Strengthening software architecture and system design skills
+Currently, I'm expanding my expertise in Artificial Intelligence, Large Language Models (LLMs), and SaaS architecture while continuously improving my software design and system architecture skills.
 
 ---
 
-## 💻 Tech Stack
+# 🎯 Current Focus
+
+- 📱 Building scalable Flutter applications
+- ⚙️ Backend Development with Node.js & Express.js
+- 🗄️ PostgreSQL Database Design
+- 🤖 AI & Large Language Model Applications
+- ☁️ SaaS Architecture
+- 🧠 Software Architecture & System Design
+
+---
+
+# 💻 Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,nodejs,express,postgres,git,github,vscode,figma,androidstudio,html,css,js&perline=7" />
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,nodejs,express,postgres,git,github,androidstudio,vscode,html,css,js&perline=7"/>
+
+</p>
+
+<p align="center">
+
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
+
 </p>
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-| Project | Description |
-|---------|-------------|
-| 📱 **College Management System** | A role-based academic ERP developed with Flutter, Node.js, and PostgreSQL. |
-| 🤖 **AI Career Assistant** | An AI-powered platform for career guidance, resume generation, and interview preparation. |
-| 🌌 **Gravity Zero Studio** | A collection of premium Flutter UI designs and modern SaaS experiences. |
-| 🌐 **Portfolio Website** | A responsive developer portfolio showcasing projects, skills, and experience. |
+| Project | Description | Technologies |
+|----------|-------------|--------------|
+| 📱 **Service Provider & Booking App** | A multi-role service marketplace featuring client booking, provider management, admin dashboard, secure payments, real-time chat, and Instagram-style service reels. | Flutter • Firebase • Node.js • PostgreSQL |
+| 🎉 **Wish On Time** | A smart birthday celebration app that delivers scheduled wishes at the perfect moment with reminders, real-time chat, and personalized surprises. | Flutter • Dart • Firebase • Node.js |
+| 🤖 **AI Attendance System** | AI-powered attendance system that automatically verifies student identity using facial recognition for secure and accurate attendance tracking. | Flutter • Dart • Node.js • PostgreSQL |
+| 🔐 **Password Manager App** | Privacy-focused password manager with encrypted vaults, biometric authentication, and secure credential management. | Flutter • Dart • Node.js • Supabase |
+| 💬 **Chat Application** | A scalable real-time messaging application supporting private chats, groups, typing indicators, and media sharing. | Flutter • Socket.IO • Node.js |
+| 🎂 **Birthday Celebration Website** | A cinematic birthday surprise website featuring animations, background music, and a personalized memory gallery. | React • Tailwind CSS • Framer Motion |
 
 ---
 
-## 🌐 Connect With Me
+# 🌐 Connect With Me
 
 <p align="center">
-<a href="mailto:YOUR_EMAIL">
+
+<a href="mailto:YOUR_EMAIL" target="_blank">
 <img src="https://skillicons.dev/icons?i=gmail" />
 </a>
+
 &nbsp;&nbsp;
-<a href="www.linkedin.com/in/sariya-liaqat-266358407">
+
+<a href="https://www.linkedin.com/in/sariya-liaqat-266358407" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
+
 &nbsp;&nbsp;
-<a href="https://github.com/SariyaLiaqat">
+
+<a href="https://github.com/SariyaLiaqat" target="_blank">
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
+
 </p>
